@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#24532e" />
+  <circle cx="480" cy="260" r="120" fill="none" stroke="#f7fff1" stroke-width="12" />
+  <path d="M480 120v280M340 260h280M380 160l200 200M580 160L380 360" stroke="#b7ff70" stroke-width="8" opacity=".85" />
+  <text x="480" y="530" fill="#f7fff1" text-anchor="middle" font-family="Arial" font-size="34">
+    Replace with Runic Winds screenshot
+  </text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#14384a" />
+  <rect x="70" y="75" width="820" height="450" rx="28" fill="#17243a" stroke="#70e1ff" stroke-width="4" />
+  <rect x="115" y="130" width="280" height="30" rx="15" fill="#70e1ff" />
+  <rect x="115" y="195" width="730" height="70" rx="18" fill="#27465b" />
+  <rect x="115" y="290" width="730" height="70" rx="18" fill="#27465b" />
+  <rect x="115" y="385" width="480" height="70" rx="18" fill="#27465b" />
+  <text x="480" y="560" fill="#e6faff" text-anchor="middle" font-family="Arial" font-size="28">
+    Replace with React project screenshot
+  </text>
+</svg>

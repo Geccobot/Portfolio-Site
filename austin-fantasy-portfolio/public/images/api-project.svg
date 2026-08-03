@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#4b163d" />
+  <rect x="90" y="80" width="780" height="420" rx="24" fill="#17101f" stroke="#ff78d1" stroke-width="4" />
+  <g fill="#ff9ede" font-family="monospace" font-size="28">
+    <text x="140" y="220">GET /api/tasks</text>
+    <text x="140" y="280">POST /api/auth/login</text>
+    <text x="140" y="340">PATCH /api/tasks/:id</text>
+    <text x="140" y="400">200 OK</text>
+  </g>
+  <text x="480" y="555" fill="#ffe8f7" text-anchor="middle" font-family="Arial" font-size="28">
+    Replace with API documentation screenshot
+  </text>
+</svg>
