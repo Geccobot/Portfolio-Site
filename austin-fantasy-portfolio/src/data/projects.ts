@@ -8,6 +8,7 @@ export type Project = {
   readmeUrl: string;
   liveUrl?: string;
   accentClass: string;
+  demoUrl?: string;
 };
 
 export const projects: Project[] = [
@@ -32,11 +33,12 @@ export const projects: Project[] = [
     title: "Runic Winds",
     category: "Game Development and UX",
     description:
-      "An original action-adventure RPG built in Godot. I design gameplay systems, menus, interaction flows, quests, dialogue, save systems, and gesture-based magic with a strong focus on player experience.",
+      "An original action-adventure RPG built in Godot. The demo is live on Steam. I designed gameplay systems, menus, interaction flows, quests, dialogue, save systems, and gesture-based magic with a strong focus on player experience.",
     image: "/images/RunicWindsScreenShot.png",
     imageAlt: "Preview of the Runic Winds game project",
     technologies: ["Godot", "GDScript", "Game UX", "Systems Design"],
     readmeUrl: "https://github.com/Geccobot/Runic-Winds",
+    demoUrl: "https://store.steampowered.com/app/4332210/Runic_Winds/",
     accentClass: "project-card--lime",
   },
   {

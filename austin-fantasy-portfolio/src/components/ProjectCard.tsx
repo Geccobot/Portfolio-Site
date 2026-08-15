@@ -1,4 +1,5 @@
 import { ExternalLink, Github } from "lucide-react";
+import { FaSteam } from "react-icons/fa";
 import type { Project } from "../data/projects";
 
 type ProjectCardProps = {
@@ -27,7 +28,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
           ))}
         </ul>
 
-        <div className="project-card__links">
+       <div className="project-card__links">
           <a href={project.readmeUrl} target="_blank" rel="noreferrer">
             <Github size={18} aria-hidden="true" />
             README
@@ -37,6 +38,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
             <a href={project.liveUrl} target="_blank" rel="noreferrer">
               <ExternalLink size={18} aria-hidden="true" />
               Live project
+            </a>
+          )}
+
+          {project.demoUrl && (
+            <a href={project.demoUrl} target="_blank" rel="noreferrer">
+              <FaSteam size={18} aria-hidden="true" />
+              View on Steam
             </a>
           )}
         </div>
