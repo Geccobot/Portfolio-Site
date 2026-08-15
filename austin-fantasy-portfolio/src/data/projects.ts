@@ -50,4 +50,25 @@ export const projects: Project[] = [
     readmeUrl: "https://github.com/Geccobot/Task-Managment-API",
     accentClass: "project-card--magenta",
   },
+
+  {
+  title: "Cloud-Native Full-Stack Application",
+  category: "Cloud & DevOps Engineering",
+  description:
+    "A production-style React and Node.js application deployed to AWS with Pulumi infrastructure, Docker, GitHub Actions CI/CD, PostgreSQL RDS, automated rollback, CloudWatch monitoring, and SNS alerts.",
+  image: "/images/CICDsiteSS.png",
+  imageAlt: "Preview of the AWS cloud-native full-stack application",
+  technologies: [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Docker",
+    "AWS",
+    "Pulumi",
+    "GitHub Actions",
+    "PostgreSQL",
+  ],
+  readmeUrl: "https://github.com/Geccobot/cloud-cicd-project",
+  accentClass: "project-card--cyan",
+  },
 ];

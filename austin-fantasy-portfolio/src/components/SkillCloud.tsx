@@ -16,6 +16,18 @@ const skills = [
   "GDScript",
   "C#",
   "Git",
+  "GitHub Actions",
+  "Docker",
+  "AWS",
+  "Pulumi",
+  "CI/CD",
+  "CloudWatch",
+  "SNS",
+  "Game UX",
+  "Systems Design",
+  "Interaction Design",
+  "Agile Development",
+  
 ];
 
 export function SkillCloud() {
