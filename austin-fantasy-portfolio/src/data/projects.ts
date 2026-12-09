@@ -13,6 +13,18 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Fourfold",
+    category: "Full-Stack Game Development",
+    description:
+      "An original two-player elemental strategy card game. As team lead and game engine developer, I designed and implemented card effects, turn resolution, scoring, deck validation, and automated tests, coordinating integration with the multiplayer backend and React interface.",
+    image: "/images/fourfold.svg",
+    imageAlt: "Fourfold emblem and four elemental symbols",
+    technologies: ["TypeScript", "React", "Node.js", "PostgreSQL", "Vitest", "Multiplayer"],
+    readmeUrl: "https://github.com/Geccobot/Fourfold",
+    liveUrl: "https://fourfold-3znh.onrender.com/",
+    accentClass: "project-card--cyan",
+  },
+  {
     title: "React Zustand Todo Application",
     category: "Frontend Engineering",
     description:
