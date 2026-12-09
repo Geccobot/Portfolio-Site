@@ -77,8 +77,8 @@ function App() {
             <div className="portrait-frame">
               <img
                 className="profile-photo"
-                src="images\image0 (1).jpeg"
-                alt="Austin Nance professional headshot placeholder"
+                src="/images/image0 (1).jpeg"
+                alt="Austin Nance professional headshot"
               />
 
               <div className="portrait-frame__label">
