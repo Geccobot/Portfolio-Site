@@ -9,12 +9,16 @@ import {
   Sparkles,
   TerminalSquare,
 } from "lucide-react";
+import { useState } from "react";
 import { Header } from "./components/Header";
 import { ProjectCard } from "./components/ProjectCard";
 import { SkillCloud } from "./components/SkillCloud";
 import { projects } from "./data/projects";
 
 function App() {
+  const [filter, setFilter] = useState("All");
+  const categories = ["All", "Web & Backend", "Mobile", "Games", "Cloud"];
+  const visibleProjects = projects.filter(p => filter === "All" || (filter === "Mobile" ? p.category.includes("Mobile") : filter === "Games" ? p.category.includes("Game") : filter === "Cloud" ? p.category.includes("Cloud") : !/Mobile|Game|Cloud/.test(p.category)));
   return (
     <div id="top">
       <Header />
@@ -26,7 +30,7 @@ function App() {
           <div className="hero__decor hero__decor--three" aria-hidden="true" />
 
           <div className="hero__copy">
-            <p className="eyebrow">Frontend-focused full-stack developer</p>
+            <p className="eyebrow">Full-stack software developer</p>
 
             <h1 id="hero-title">
               I create software that feels
@@ -128,15 +132,13 @@ function App() {
               </p>
             </div>
 
-            <div className="about-panel">
-              <div className="about-panel__header">
-                <span>Tools of the trade</span>
-                <span aria-hidden="true">✦</span>
-              </div>
 
-              <SkillCloud />
-            </div>
           </div>
+        </section>
+
+        <section id="skills" className="content-section section-shell" aria-labelledby="skills-title">
+          <div className="section-heading"><p className="eyebrow">Technical skills</p><h2 id="skills-title">Technology stack</h2></div>
+          <SkillCloud />
         </section>
 
         <section
@@ -156,8 +158,9 @@ function App() {
             </p>
           </div>
 
+          <div className="project-filters" role="group" aria-label="Filter projects">{categories.map(category => <button type="button" key={category} aria-pressed={filter === category} className="skill-chip" onClick={() => setFilter(category)}>{category}</button>)}</div>
           <div className="projects-grid">
-            {projects.map((project) => (
+            {visibleProjects.map((project) => (
               <ProjectCard key={project.title} project={project} />
             ))}
           </div>

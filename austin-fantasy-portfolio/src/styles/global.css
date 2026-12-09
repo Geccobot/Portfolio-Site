@@ -848,3 +848,13 @@ h1, h2, h3 {
   color: rgba(199, 167, 90, 0.65);
   letter-spacing: 0.12em;
 }
+
+/* Expanded technical skills and project filtering */
+#about .about-layout { grid-template-columns: 1fr; }
+.skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1rem; }
+.skill-group { border: 1px solid rgba(190,166,108,.3); border-radius: 12px; padding: 1.25rem; background: rgba(120,140,110,.06); }
+.skill-group h3 { margin: 0 0 .85rem; font-size: 1.05rem; }
+.project-filters { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.5rem; }
+.project-filters button { cursor: pointer; font: inherit; }
+.project-filters button[aria-pressed="true"] { outline: 2px solid #c9b579; outline-offset: 2px; }
+.project-filters button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

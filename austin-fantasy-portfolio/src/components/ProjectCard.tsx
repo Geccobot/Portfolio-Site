@@ -13,6 +13,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <img
           className="project-card__image"
           src={project.image}
+          loading="lazy"
           alt={project.imageAlt}
         />
         <span className="project-card__category">{project.category}</span>
@@ -29,10 +30,10 @@ export function ProjectCard({ project }: ProjectCardProps) {
         </ul>
 
        <div className="project-card__links">
-          <a href={project.readmeUrl} target="_blank" rel="noreferrer">
+          {project.readmeUrl && <a href={project.readmeUrl} target="_blank" rel="noreferrer">
             <Github size={18} aria-hidden="true" />
-            README
-          </a>
+            Source code
+          </a>}
 
           {project.liveUrl && (
             <a href={project.liveUrl} target="_blank" rel="noreferrer">
